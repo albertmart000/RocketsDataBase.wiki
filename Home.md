@@ -17,3 +17,11 @@ You can consult the JSON schemas at:
 - [challenge.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430536/challenge.txt)
 - [filters-info.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430538/filters-info.txt)
 - [sort-info.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430537/sort-info.txt)
+
+## MongoDB collections schema
+
+You can consult the JSON schemas at:
+
+
+
+
