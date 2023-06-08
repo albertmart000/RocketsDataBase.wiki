@@ -24,8 +24,8 @@ You can consult the JSON schemas at:
 
 
 
-- [schema1] (https://user-images.githubusercontent.com/1706861/236806697-c7742ce5-68f3-45ac-b0a1-38494f3b7669.png)
-- [schema1] (https://user-images.githubusercontent.com/71904337/236169688-7e406a9b-6b7e-439c-ad30-172f78bccc30.JPG)
+- [schema1.png] (https://user-images.githubusercontent.com/1706861/236806697-c7742ce5-68f3-45ac-b0a1-38494f3b7669.png)
+- [schema2.JPG] (https://user-images.githubusercontent.com/71904337/236169688-7e406a9b-6b7e-439c-ad30-172f78bccc30.JPG)
 
 
 
